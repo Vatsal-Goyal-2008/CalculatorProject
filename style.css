@@ -1,8 +1,8 @@
 body {
-    font-family: "Segoe UI", Arial, sans-serif;
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
     background:
-        radial-gradient(circle at 15% 20%, #dbeafe 0 12%, transparent 13%),
-        linear-gradient(135deg, #f8fafc, #e2e8f0);
+        radial-gradient(circle at 82% 18%, rgba(253, 186, 116, 0.38) 0 9%, transparent 10%),
+        linear-gradient(145deg, #fffaf5, #f5e9dc);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -10,24 +10,24 @@ body {
     margin: 0;
 }
 .calculator {
-    background-color: rgba(255, 255, 255, 0.96);
+    background-color: #2f3a32;
     width: 350px;
     max-width: calc(100% - 70px);
     padding: 28px;
-    border-radius: 18px;
-    border: 1px solid #e2e8f0;
-    box-shadow: 0 18px 45px rgba(51, 65, 85, 0.16);
+    border-radius: 24px 24px 24px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 12px 16px 0 #e7c6a4, 0 22px 45px rgba(69, 52, 35, 0.18);
 }
 h2 {
     text-align: center;
-    color: #1e293b;
+    color: #fff7ed;
     margin: 0 0 22px;
     letter-spacing: 0.5px;
 }
 label {
     display: block;
     margin-top: 15px;
-    color: #475569;
+    color: #d7ddd7;
     font-size: 14px;
     font-weight: 600;
 }
@@ -36,16 +36,19 @@ input {
     padding: 12px;
     margin: 8px 0;
     box-sizing: border-box;
-    border: 1px solid #cbd5e1;
-    border-radius: 8px;
-    background-color: #f8fafc;
-    color: #0f172a;
+    border: 1px solid #68766c;
+    border-radius: 10px;
+    background-color: #3a463d;
+    color: #fff7ed;
     outline: none;
 }
 input:focus {
-    border-color: #6366f1;
-    background-color: #ffffff;
-    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+    border-color: #f7a94a;
+    background-color: #424f45;
+    box-shadow: 0 0 0 3px rgba(247, 169, 74, 0.16);
+}
+input::placeholder {
+    color: #aeb7b0;
 }
 .buttons {
     display: grid;
@@ -55,8 +58,8 @@ input:focus {
 }
 button {
     padding: 11px 8px;
-    background-color: #4f46e5;
-    color: white;
+    background-color: #f5b56b;
+    color: #2f3a32;
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -65,19 +68,19 @@ button {
     transition: transform 120ms ease, background-color 120ms ease;
 }
 button:hover {
-    background-color: #4338ca;
+    background-color: #ffc77f;
     transform: translateY(-1px);
 }
 button:active {
     transform: translateY(0);
 }
 #result {
-    background-color: #eef2ff;
-    color: #3730a3;
+    background-color: #263029;
+    color: #fff7ed;
     padding: 14px;
     margin: 18px 0 0;
     text-align: center;
     border-radius: 8px;
-    border-left: 4px solid #6366f1;
+    border-left: 4px solid #f5b56b;
     font-size: 17px;
 }
